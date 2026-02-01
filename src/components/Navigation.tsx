@@ -1,11 +1,13 @@
 import { Link, useLocation } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Sprout } from "lucide-react";
+import path from "path";
 
 const Navigation = () => {
   const location = useLocation();
 
   const navItems = [
+    {label:"Ai chatbot",path:"https://chatgpt.com/"},
     { label: "Crop Suggestions", path: "/crop-suggestions" },
     { label: "Subsidies", path: "/subsidies" },
     { label: "Market Prices", path: "/market-prices" },
